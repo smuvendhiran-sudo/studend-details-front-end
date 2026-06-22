@@ -1,0 +1,2 @@
+# studend-details-front-end
+
